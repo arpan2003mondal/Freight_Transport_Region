@@ -24,6 +24,7 @@ public class Terminals {
 
     @Size(min = 3, max = 30, message = "Country must be between 3 and 30 characters")
     private String country;
+
     private String itemType;
 
     @Size(max = 25, message = "Terminal description must not exceed 25 characters")
